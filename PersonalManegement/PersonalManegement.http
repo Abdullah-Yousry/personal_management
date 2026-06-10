@@ -1,0 +1,6 @@
+@PersonalManegement_HostAddress = http://localhost:5207
+
+GET {{PersonalManegement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
